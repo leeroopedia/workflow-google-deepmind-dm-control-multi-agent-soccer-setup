@@ -1,0 +1,4 @@
+dm_control>=1.0.0
+mujoco>=3.0.0
+numpy>=1.23.0
+dm_env>=1.6
